@@ -1,0 +1,10 @@
+{
+  "appId": "com.mamunur.subtitlesite",
+  "appName": "Subtitles Translator",
+  "webDir": "www",
+  "server": {
+    "url": "https://subtitlestranslator.com/en/",
+    "cleartext": false,
+    "allowNavigation": ["subtitlestranslator.com", "*.subtitlestranslator.com"]
+  }
+}
